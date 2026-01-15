@@ -1,0 +1,150 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    /* purely black background */
+    font-family: 'Inter', sans-serif;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    /* typical mobile width constraint */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Profile Section */
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.profile-img {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #333;
+    /* subtle border */
+}
+
+.name {
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+}
+
+.tagline {
+    color: #888;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+/* Links Section */
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+}
+
+.link-btn {
+    display: flex;
+    align-items: center;
+    /* Center vertically */
+    justify-content: center;
+    /* Center content horizontally */
+    position: relative;
+    /* For absolute positioning of icon if needed, but flex is better here */
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+    /* Full rounded corners */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    color: #000000;
+    /* Text color for contrast on pastel buttons */
+    width: 100%;
+}
+
+/* Icon specific styling */
+.link-btn i {
+    font-size: 1.25rem;
+    position: absolute;
+    left: 1.5rem;
+    /* Anchor icon to the left */
+}
+
+.link-btn span {
+    text-align: center;
+    width: 100%;
+    /* Ensure text is centered relative to button width */
+}
+
+/* Button Colors (Pastels) */
+/* CHANGE: Button colors here */
+.github {
+    background-color: #cfbaf0;
+    /* Pastel Purple */
+}
+
+.resume {
+    background-color: #b5ead7;
+    /* Pastel Green */
+}
+
+.linkedin {
+    background-color: #ffb7b2;
+    /* Pink (swapped) */
+}
+
+.instagram {
+    background-color: #ffc8dd;
+    /* Pastel Pink */
+}
+
+.spotify {
+    background-color: #ffdac1;
+    /* Pastel Orange/Peach */
+}
+
+.business {
+    background-color: #a0c4ff;
+    /* Pastel Blue */
+}
+
+/* Hover Effects */
+.link-btn:hover {
+    transform: scale(1.03);
+    /* Subtle scale up */
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    /* Glow effect */
+}
+
+/* Responsive Tweaks */
+@media (max-width: 400px) {
+    .link-btn {
+        padding: 0.875rem 1rem;
+    }
+
+    .link-btn i {
+        left: 1rem;
+    }
+}
